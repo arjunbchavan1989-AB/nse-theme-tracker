@@ -35,11 +35,11 @@ Period returns use 1/5/21/63 completed sessions. Group returns are equal-weight 
 
 Group score (0–100), ranked separately for industries and themes:
 
-- 55% momentum composite: 20% 1W percentile +35% 1M percentile +45% 3M percentile.
+- 55% momentum composite: 40% 1W percentile +40% 1M percentile +20% 3M percentile.
 - 25% percentile of mean member 3M excess return over Nifty MidSmallcap 400.
 - 20% observed percentage of the original four-filter group's known-history members above SMA50. The denominator retains below-SMA50 stocks; this breadth statistic must not degenerate to100% after trend filtering.
 
-Stock leader score uses full-universe component percentiles: 20% 1W +30% 1M +30% 3M +20% 3M benchmark excess.
+Stock leader score uses full-universe component percentiles: 30% 1W +30% 1M +20% 3M +20% 3M benchmark excess.
 
 Percentile ties use average ranks. Stock leaders are ranked across the above-SMA50 universe. Stocks with50–63 bars can pass the trend gate but remain unscored until3M history is available. Industry groups require **at least2 above-SMA50 members and2 members with3M history**; themes retain3 members and3 with3M history. Both require at least70%3M coverage. One-stock industries are omitted. Industry view defaults to a2-stock minimum; themes default to3.
 
