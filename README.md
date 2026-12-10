@@ -13,7 +13,7 @@ All four thresholds are strict:
 
 RS reference: **Nifty MidSmallcap 400**, exact dated exchange benchmark.
 
-Classification now additionally requires **EOD close strictly above SMA50**.
+Classification now additionally requires **EOD close strictly above EMA50**.
 Equal/below closes and stocks with fewer than50 sessions are excluded from
 industry/theme memberships, returns, charts and leader lists. This is an enforced
 pipeline rule, not an optional browser checkbox.
